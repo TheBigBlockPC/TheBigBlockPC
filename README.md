@@ -28,10 +28,17 @@ Then things tend to get slightly out of hand.
 - AI agents and function calling
 - Computer vision
 - VR and WebXR
-- Low-latency streaming
 - GPU programming
 - Building experimental developer tools
 
+## Things I use regularly
+-  ChatGPT
+-  Codex
+-  llama.cpp
+-  qwen code
+-  vs code
+-  linux
+-  pytorch
 ---
 
 ## 🚧 What I'm working on
@@ -43,7 +50,32 @@ A custom x86 operating-system project focused on learning and experimenting with
 
 The repository is currently private / unreleased and will be published when it's ready.
 
----
+## 🧠 AI & LLM experiments
+
+I've been experimenting with AI APIs and local models for a while.
+
+**local AI experiments**
+*  RAG pipelines (langchain + postgresql)
+*  tests with [billion-context](https://github.com/ranxianglei/billion-context)
+*  local coding agents (Qwen 3.8 27b)
+*  local video generation with LTX 2.x. [youtube](https://www.youtube.com/@AI_generated_clips-w3b)
+*  LoRA training (qwen image)
+*  ComfyUI
+
+**llama.cpp experiments**  
+My fork of `llama.cpp`, used for experimenting with local LLM inference and model-related development.
+
+→ [llama.cpp](https://github.com/TheBigBlockPC/llama.cpp)
+
+**OpenAI Chatbots Module**  
+A Python module for quickly building chatbots with function-calling support.
+
+→ [openai_chatbots_module](https://github.com/TheBigBlockPC/openai_chatbots_module)
+
+**GPT-4 Vision Function Calling Demo**  
+A small experiment combining GPT-4 Vision with modular function calling.
+
+→ [GPT4-vision-functioncalling-demo](https://github.com/TheBigBlockPC/GPT4-vision-functioncalling-demo)
 
 ## ✅ Finished projects
 
@@ -64,27 +96,6 @@ It includes:
 Foxy is largely finished and was **vibecoded** as an experimental project.
 
 → [TheBigBlockPC/foxy](https://github.com/TheBigBlockPC/foxy)
-
----
-
-## 🧠 AI & LLM experiments
-
-I've been experimenting with AI APIs and local models for a while.
-
-**GPT-4 Vision Function Calling Demo**  
-A small experiment combining GPT-4 Vision with modular function calling.
-
-→ [GPT4-vision-functioncalling-demo](https://github.com/TheBigBlockPC/GPT4-vision-functioncalling-demo)
-
-**OpenAI Chatbots Module**  
-A Python module for quickly building chatbots with function-calling support.
-
-→ [openai_chatbots_module](https://github.com/TheBigBlockPC/openai_chatbots_module)
-
-**llama.cpp experiments**  
-My fork of `llama.cpp`, used for experimenting with local LLM inference and model-related development.
-
-→ [llama.cpp](https://github.com/TheBigBlockPC/llama.cpp)
 
 ---
 
@@ -113,12 +124,6 @@ An extended Python list implementation with utilities for:
 An AI-related project centered around cooking and working with what is available in the fridge.
 
 → [KuehlschrankKoch](https://github.com/TheBigBlockPC/KuehlschrankKoch)
-
-### 🎥 KI-videos
-
-Experiments around AI-generated / AI-related video projects.
-
-→ [KI-videos](https://github.com/TheBigBlockPC/KI-videos)
 
 ### 💨 Räuchermännchen
 
