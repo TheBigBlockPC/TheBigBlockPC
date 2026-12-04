@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Das Entwicklerportfolio von TheBigBlockPC mit Projekten zu lokaler KI, Systemprogrammierung, Netzwerken und VR.">
+  <title>TheBigBlockPC | Entwicklerportfolio</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="start">
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#start"><span class="mark" aria-hidden="true">▦</span>TheBigBlockPC</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#projekte">Projekte</a>
+        <a href="#werkzeuge">Werkzeuge</a>
+      </nav>
+      <button id="theme-toggle" class="theme" type="button" aria-pressed="false" hidden>
+        <span aria-hidden="true">◐</span> Dunkelmodus
+      </button>
+    </div>
+  </header>
+
+  <main id="inhalt" class="wrap">
+    <section class="hero" aria-labelledby="titel">
+      <div class="hero-copy">
+        <p class="label">Entwicklerportfolio</p>
+        <h1 id="titel">Kann ich das<br><em>selbst bauen?</em></h1>
+        <p class="intro">Ich bin TheBigBlockPC. Mit dieser Frage fangen viele meiner Projekte an, vom eigenen x86-Betriebssystem bis zu lokalen KI-Modellen und VR-Prototypen.</p>
+        <div class="actions">
+          <a class="button primary" href="#projekte">Projekte ansehen</a>
+          <a class="button secondary" href="https://github.com/TheBigBlockPC">GitHub-Profil</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="figure-bar"><span aria-hidden="true">● ● ●</span> pkt_sim / 3D-Ansicht</div>
+        <img src="images/pkt_sim/3D_physical_view.png" alt="Dreidimensionale Ansicht des Netzwerksimulators pkt_sim" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section id="projekte" class="section" aria-labelledby="projekttitel">
+      <h2 id="projekttitel" class="section-head">Projekte</h2>
+      <div class="projects">
+        <article class="card lead">
+          <div class="card-body">
+            <p class="label">KI und maschinelles Lernen</p>
+            <h3>Lokale KI</h3>
+            <p>Experimente mit lokaler LLM-Inferenz in llama.cpp, RAG mit LangChain und PostgreSQL, Coding-Agenten mit Qwen sowie Long-Context-Tests mit billion-context. Dazu kommen Videogenerierung mit LTX 2.x und ComfyUI sowie LoRA-Training mit Qwen Image.</p>
+            <div class="links">
+              <a href="https://github.com/TheBigBlockPC/llama.cpp">llama.cpp-Fork</a>
+              <a href="https://github.com/TheBigBlockPC/KI-videos">KI-Videos</a>
+              <a href="https://www.youtube.com/@AI_generated_clips-w3b">YouTube</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <p class="label">Virtual Reality</p>
+            <h3>Foxy SDK</h3>
+            <p>Experimenteller VR-Stack für Linux und Meta Quest mit WebXR-Tracking, Python- und C++17-APIs, OpenGL-Rendering und H.264-Encoding über NVENC. Unterstützt gemeinsame Framebuffer, CUDA IPC, eigene Hub-Welten, Controller, Audio und Mikrofon.</p>
+            <div class="links"><a href="https://github.com/TheBigBlockPC/foxy">Foxy auf GitHub</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="project-image" src="images/CustomOS.png" alt="Bildschirmfoto von CustomOS x86" loading="lazy">
+          <div class="card-body">
+            <p class="label">Systemprogrammierung</p>
+            <h3>CustomOS x86</h3>
+            <p>Ein eigenes x86-Betriebssystem, um hardwarenahe Systementwicklung praktisch zu erkunden.</p>
+            <div class="links"><a href="https://github.com/TheBigBlockPC/CustomOS_x86">CustomOS auf GitHub</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="project-image" src="images/pkt_sim/logical_view.png" alt="Logische Netzwerkansicht in pkt_sim" loading="lazy">
+          <div class="card-body">
+            <p class="label">Netzwerke</p>
+            <h3>Packet Simulator</h3>
+            <p>Netzwerksimulator mit logischer und physischer Ansicht sowie einer 3D-Darstellung.</p>
+            <div class="links">
+              <a href="https://github.com/TheBigBlockPC/pkt_sim">pkt_sim auf GitHub</a>
+              <a href="images/pkt_sim/physical_view.png">Physische Ansicht</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="project-image" src="images/timegate/timegate_hw.jpg" alt="Hardwareaufbau von Timegate" loading="lazy">
+          <div class="card-body">
+            <p class="label">IoT</p>
+            <h3>Timegate</h3>
+            <p>IoT-Projekt mit einem Hardwareaufbau und einer Weboberfläche.</p>
+            <div class="links">
+              <a href="https://github.com/TheBigBlockPC/Timegate">Timegate auf GitHub</a>
+              <a href="images/timegate/timegate_fe.png">Weboberfläche ansehen</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="project-image" src="images/R%C3%A4ucherm%C3%A4nnchen.png" alt="Bildschirmfoto des Projekts Räuchermännchen" loading="lazy">
+          <div class="card-body">
+            <p class="label">Webentwicklung</p>
+            <h3>Räuchermännchen</h3>
+            <p>Ein Webprojekt mit Node.js und Express.</p>
+            <div class="links"><a href="https://github.com/TheBigBlockPC/Raeuchermaennchen">Räuchermännchen auf GitHub</a></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="more">
+        <h3>Weitere Projekte</h3>
+        <ul class="project-list">
+          <li><a href="https://github.com/TheBigBlockPC/openai_chatbots_module">OpenAI Chatbots Module</a><span>Python-Modul für Chatbots mit Function Calling.</span></li>
+          <li><a href="https://github.com/TheBigBlockPC/GPT4-vision-functioncalling-demo">GPT-4 Vision Demo</a><span>Experiment mit Bildverarbeitung und modularem Function Calling.</span></li>
+          <li><a href="https://github.com/TheBigBlockPC/KuehlschrankKoch">KühlschrankKoch</a><span>KI-Projekt rund ums Kochen mit vorhandenen Zutaten.</span></li>
+          <li><a href="https://github.com/TheBigBlockPC/stk1160-clearnote-patch">STK1160 ClearNote Patch</a><a href="images/stk1160_patch.jpg">Projektbild ansehen</a></li>
+          <li><a href="https://github.com/TheBigBlockPC/betterList">betterList</a><span>Erweiterte Python-Listen mit Filtern, Mapping, Statistik und Stichproben.</span></li>
+          <li><a href="https://github.com/TheBigBlockPC/android_assembly_app">Android Assembly App</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="werkzeuge" class="section toolkit" aria-labelledby="werkzeugtitel">
+      <h2 id="werkzeugtitel">Werkzeuge &amp; Technologien</h2>
+      <div class="tool-groups">
+        <div><h3>KI &amp; Entwicklung</h3><p>Python, PyTorch, llama.cpp, OpenAI APIs, ChatGPT, Codex, Qwen Code, VS Code</p></div>
+        <div><h3>Systeme &amp; Grafik</h3><p>C++, Linux, x86, OpenGL, CUDA, NVENC, Shared Memory</p></div>
+        <div><h3>Web &amp; Netzwerke</h3><p>JavaScript, Node.js, WebXR, WebSockets</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="#start"><span class="mark" aria-hidden="true">▦</span>TheBigBlockPC</a>
+    <a href="https://github.com/TheBigBlockPC?tab=repositories">Alle Repositories auf GitHub</a>
+  </footer>
+</body>
+</html>
